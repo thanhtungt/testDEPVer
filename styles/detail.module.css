@@ -1,0 +1,22 @@
+
+.pagination li{
+   @apply p-0 inline-block leading-tight border border-gray-300 hover:bg-gray-100 hover:text-gray-700 dark:bg-gray-800 dark:border-gray-700 dark:text-gray-400 dark:hover:bg-gray-700 dark:hover:text-white;
+}
+.pagination ul {
+   @apply rounded-lg inline-flex -space-x-px;
+}
+.pagination  a {
+    @apply h-full inline-block px-3 py-2
+}
+.active {
+   @apply text-blue-600 bg-blue-50
+}
+.previous{
+   @apply rounded-l-lg;
+}
+.next {
+   @apply rounded-r-lg;
+}
+.disabled{
+   @apply opacity-70 text-gray-500
+}
